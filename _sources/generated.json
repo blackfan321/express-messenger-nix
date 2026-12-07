@@ -8,11 +8,11 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-mePDZYMV4kpJCgK5mGyi5hmLflkc9HCMs1/3LCSr2B0=",
+            "sha256": "sha256-gmBKFEuGE1hxDwGQs+WibyaLa00LeXzPeP/jGc8wOmk=",
             "type": "url",
-            "url": "https://updates.express.ms/desktop/eXpress-3.78.62-arm64.dmg"
+            "url": "https://updates.express.ms/desktop/eXpress-3.79.80-arm64.dmg"
         },
-        "version": "3.78.62"
+        "version": "3.79.80"
     },
     "express-linux": {
         "cargoLock": null,
@@ -23,10 +23,10 @@
         "pinned": false,
         "src": {
             "name": null,
-            "sha256": "sha256-vsv8WXLWY8+A6m8QVT2S1MOlbgTmJeDksB3AlZ6gqBw=",
+            "sha256": "sha256-WJw3YVl57Yv8AO7vj4ez9ToVY/G3prKF4eGcEEdV7MI=",
             "type": "url",
-            "url": "https://updates.express.ms/desktop/eXpress-3.78.62.AppImage"
+            "url": "https://updates.express.ms/desktop/eXpress-3.79.80.AppImage"
         },
-        "version": "3.78.62"
+        "version": "3.79.80"
     }
 }
