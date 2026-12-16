@@ -8,18 +8,18 @@
 {
   express-darwin = {
     pname = "express-darwin";
-    version = "3.79.80";
+    version = "3.79.85";
     src = fetchurl {
-      url = "https://updates.express.ms/desktop/eXpress-3.79.80-arm64.dmg";
-      sha256 = "sha256-gmBKFEuGE1hxDwGQs+WibyaLa00LeXzPeP/jGc8wOmk=";
+      url = "https://updates.express.ms/desktop/eXpress-3.79.85-arm64.dmg";
+      sha256 = "sha256-AYS+AJhew7mXIyp2ekHFKe+qtk4mfYox151zyQ6hgwg=";
     };
   };
   express-linux = {
     pname = "express-linux";
-    version = "3.79.80";
+    version = "3.79.85";
     src = fetchurl {
-      url = "https://updates.express.ms/desktop/eXpress-3.79.80.AppImage";
-      sha256 = "sha256-WJw3YVl57Yv8AO7vj4ez9ToVY/G3prKF4eGcEEdV7MI=";
+      url = "https://updates.express.ms/desktop/eXpress-3.79.85.AppImage";
+      sha256 = "sha256-pIfkI05ozUcSXo0b84MsYgGEBE4SFbgjkmICNhcI3Fs=";
     };
   };
 }
